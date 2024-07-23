@@ -93,14 +93,14 @@ def close_camera():
 
 def open_app(app_name):
     apps = {
-         'word': 'C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE',
-        'excel': 'C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE',
-        'powerpoint': 'C:\\Program Files\\Microsoft Office\\root\\Office16\\POWERPNT.EXE',
-        'onenote': 'C:\\Program Files\\Microsoft Office\\root\\Office16\\ONENOTE.EXE',
+         'word': 'WINWORD.EXE',#set your word target location
+        'excel': 'EXCEL.EXE#set your excel target location
+        'powerpoint': 'POWERPNT.EXE',#set your power point target location
+        'onenote': 'ONENOTE.EXE',#set your onenote target location
         'notepad': 'notepad.exe',
         'calculator': 'calc.exe',
-        'chrome': 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
-        'spotify':'Spotify.exe'
+        'chrome': 'chrome.exe', #set your chrome target location
+        # 'spotify':'Spotify.exe'
         # Add process names for other apps if necessary
     }
     
@@ -116,13 +116,13 @@ def open_app(app_name):
 
 def close_app(app_name):
     app_processes = {
-         'word': 'C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE',
-        'excel': 'C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE',
-        'powerpoint': 'C:\\Program Files\\Microsoft Office\\root\\Office16\\POWERPNT.EXE',
-        'onenote': 'C:\\Program Files\\Microsoft Office\\root\\Office16\\ONENOTE.EXE',
+         'word': 'WINWORD.EXE',#set your word target location
+        'excel': 'EXCEL.EXE#set your excel target location
+        'powerpoint': 'POWERPNT.EXE',#set your power point target location
+        'onenote': 'ONENOTE.EXE',#set your onenote target location
         'notepad': 'notepad.exe',
         'calculator': 'calc.exe',
-        'chrome': 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+        'chrome': 'chrome.exe', #set your chrome target location
         # 'spotify':'Spotify.exe'
         # Add process names for other apps if necessary
     }
