@@ -8,5 +8,5 @@
 - import os
 - import random
 - import psutil(pip install psutil)
-- import cv2(pip install cv)
+- import cv2(pip install open_cv)
 - import subprocess(pip install subprocess)
