@@ -1,4 +1,4 @@
-# python-projects
+# Desktop Virtual Assistant
 ### used libraries are
 - import pyttsx3(pip install pyttsx3)
 - import datetime
